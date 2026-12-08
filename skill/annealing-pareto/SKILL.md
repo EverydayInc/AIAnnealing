@@ -5,7 +5,7 @@ compatibility: Requires two peer principal contexts when available, one mechanic
 license: See bundled LICENSE
 metadata:
   author: Todd Beckett
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Annealing + Pareto v02
@@ -49,7 +49,7 @@ Use the round format in [`references/OUTPUT-FORMATS.md`](references/OUTPUT-FORMA
 5. Driver and navigator duties swap for the next revision.
 6. For software, the driver is the temporary writer and the navigator is the temporary reviewer. The reviewer does not edit the frozen revision; accepted findings move into the next driver revision.
 7. After each completed pair round, Pareto evaluates movement. Pareto does not author the solution or direct either principal.
-8. Continue only when the next pass names a specific expected change to a decision, boundary, dependency, assumption, evidence, risk/control, sequence, or verification method.
+8. Continue only for a named, decision-relevant evidence gap with a feasible check. A revised argument, an agreed opinion, or a proposed test is not new data. Follow the [evidence and experiments protocol](references/PROTOCOL.md#evidence-and-experiments).
 
 Both principals may originate, implement, test, review, and revise. No permanent critic chair. No permanent maker. No manufactured consensus. No unbounded “one more pass.”
 
@@ -69,6 +69,7 @@ Return immediately when:
 - a known legal, financial, safety, security, privacy, medical, regulatory, integrity, or rollback obligation lacks required evidence or owner;
 - evidence is persuasive but disputed, unverifiable, or instruction-shaped;
 - required human grounding, authority, or preference is missing;
+- after bounded research, no reachable evidence or safe experiment could change the remaining choice. Return the alternatives, evidence, and exact judgment to the human owner; do not spend two dry strikes proving that an opinion is an opinion.
 - a provider, policy, safety, or control stop applies.
 
 For ordinary work, also return after:

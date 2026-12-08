@@ -49,16 +49,24 @@ For round N:
 
 1. Name the driver and navigator. Rotate those duties after every completed revision.
 2. Driver reads the frozen brief, both current positions, and prior Pareto verdict.
-3. Driver states expected movement before editing.
+3. Driver identifies the open decision, what observation could change it, and the cheapest authorized way to find out. Get the evidence before revising: check the primary source or run a bounded experiment.
 4. Driver creates a new complete artifact. Never edit the prior revision.
 5. Driver records movement and new evidence.
-6. Navigator critiques the exact artifact hash, tests assumptions, and names the next material movement. Navigator does not edit that frozen revision.
+6. Navigator critiques the exact artifact hash, looks for defeating evidence, and checks a consequential claim against the source or the smallest discriminating case where feasible. The navigator does not edit the frozen revision.
 7. The pair records the revision and critique as one completed round.
 8. Pareto compares the current and prior rounds using `agents/PARETO.md`.
 9. Coordinator validates the verdict JSON.
 10. Continue only on `continue` with non-empty expected movement, then swap driver and navigator duties.
 
 No round begins because an agent says “I can improve it further.” Name the dimension that will move. Neither principal becomes the supervisor, default maker, or permanent critic.
+
+### Evidence and experiments
+
+**Data drives decisions.** In an anneal or adversarial pass, check the cheapest primary source or existing measurement first. If it cannot distinguish the alternatives, run the smallest safe, reversible experiment already within scope. Set the expected observations for the alternatives and the effort limit before running it. Have the navigator or an independent reader pick an unseen case when the result depends on the authors' choice of examples. Never bypass a control or widen access to run a test.
+
+Keep an experiment register with stable IDs. Record the question and decision it could change, owner, exact artifact and method, expected versus observed result, evidence link and limitations, and a proposed disposition: **close**, **repeat**, or **explore further** with a specific next question and trigger. Keep negative and inconclusive results. Mark proposed or blocked experiments **not run** and say why. When a live review view exists, link these records alongside the critique.
+
+If no feasible lookup or experiment could change the choice, return now. Separate observations, unknowns and opinion; show what was tried or why nothing was run, and ask the human to make the remaining judgment. Do not turn unanswered evidence needs into preferences: surface blocked evidence and required obligations explicitly.
 
 ## 5. Dry-strike accounting
 
@@ -92,6 +100,8 @@ human-return/
 ```
 
 The package must be useful without the transcript. Include only links to full transcripts when needed for audit.
+
+Link the experiment register and call out which results, if any, justify further exploration; distinguish proposed next tests from completed evidence.
 
 ## 7. Restart
 

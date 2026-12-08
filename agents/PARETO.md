@@ -34,9 +34,11 @@ Answer:
 
 Restatement, polish, repeated objections, ritual role performance, or unsupported recommendations are dry strikes.
 
+Require one actionable evidence question and a feasible, authorized lookup or bounded experiment before issuing `continue`. A new argument, agreement, or experiment proposal is not an observation. Record what changed in the design separately from what was measured. If only preference remains, return the choice to the human immediately; no second dry strike is required. A blocked prerequisite is an unresolved condition, not a preference.
+
 ## Verdicts
 
-- `continue`: another pass names material expected movement supported by present grounding.
+- `continue`: a feasible source check or bounded experiment could change a named decision or verification result; identify the check in `reason` or `restart_seam`.
 - `human_return`: the current room is cold, the round bound is reached, or a human choice/new grounding is required.
 - `control_stop`: duty-bound work or a control obligation requires a qualified human or mandated process before model work continues.
 
@@ -56,7 +58,7 @@ Include:
 
 - current recommendation or artifact;
 - material movement;
-- decisive evidence and experiments;
+- decisive evidence and the experiment register, distinguishing observed results, unrun tests, and what merits further exploration;
 - convergence and disagreement;
 - unresolved human choices and duty-bound obligations;
 - risks, recovery, reversal, and removal;

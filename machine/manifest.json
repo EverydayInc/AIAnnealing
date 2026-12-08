@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "package": "annealing-pareto-v02",
-  "version": "2.0.0",
-  "prepared": "2026-11-22",
+  "version": "2.1.0",
+  "prepared": "2026-12-08",
   "owner": "Everyday Inc",
   "original_author": "Todd Beckett",
   "license": "Everyday Community License \u2014 Annealing + Pareto Toolkit v1.0",
@@ -56,8 +56,8 @@
     },
     {
       "path": "agents/PARETO.md",
-      "bytes": 3718,
-      "sha256": "7bc1a8c9e5bce6a019a71b7926e6dfc2a4b927789810eeaac6078616397d2f05"
+      "bytes": 4327,
+      "sha256": "fc3acdbd45df2ff768c5792284636fe0a2e5010d157870de72f74872430cf240"
     },
     {
       "path": "examples/positive-long-tail/README.md",
@@ -176,8 +176,8 @@
     },
     {
       "path": "skill/annealing-pareto/SKILL.md",
-      "bytes": 5618,
-      "sha256": "a792f68f13bcbe4c00604b2aff3553b455d1937ed08e7d4e9660414691a8b81d"
+      "bytes": 5942,
+      "sha256": "36c563d677b4aec32a9f42e0076d4448812408f2e457bb5f7d170b21a3846399"
     },
     {
       "path": "skill/annealing-pareto/references/OUTPUT-FORMATS.md",
@@ -186,8 +186,8 @@
     },
     {
       "path": "skill/annealing-pareto/references/PROTOCOL.md",
-      "bytes": 4467,
-      "sha256": "72771b5beb41294439ceb6c9eec69eb8f37abfa2c3c687a38ac2fa4a15134bf4"
+      "bytes": 6210,
+      "sha256": "57df597ac0f35284cbd25e0ba73e350cce58ab28690e7b12959cc1e6a67a14d8"
     },
     {
       "path": "skill/annealing-pareto/references/SAFETY-BOUNDARIES.md",
