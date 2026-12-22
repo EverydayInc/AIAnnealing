@@ -5,7 +5,7 @@ compatibility: Requires two peer principal contexts when available, one mechanic
 license: See bundled LICENSE
 metadata:
   author: Todd Beckett
-  version: "2.1.0"
+  version: "2.1.1"
 ---
 
 # Annealing + Pareto v02
@@ -21,7 +21,7 @@ Use an equal-authority pair: independent openings first, then rotating driver an
 3. For `duty_bound`, Pareto may stop model churn only. It MUST preserve obligations and return to a qualified human or required control process. It MUST NOT declare completeness, approval, acceptance, compliance, or safety.
 4. Freeze one byte-identical brief. Include outcome, evidence, revisions, constraints, non-goals, acceptance, effects, risks, falsifiers, and maximum rounds.
 5. Hash the brief and every artifact. Record model family/build and role identity.
-6. Name Principal A, Principal B, the mechanics-only coordinator, Pareto evaluator, and human owner. Different model families are preferred. Disclose if unavailable.
+6. Name both principals by their own names, plus the mechanics-only coordinator, Pareto evaluator, and human owner. Never label the pair A/B, 1/2, or first/second: a label that sorts is a rank. Different model families are preferred. Disclose if unavailable.
 7. Assign the first driver and navigator explicitly. Rotate those duties after each revision. Neither principal is the lead, manager, master, slave, or Warden.
 
 ## Independent openings
@@ -42,7 +42,7 @@ Use the round format in [`references/OUTPUT-FORMATS.md`](references/OUTPUT-FORMA
 
 ## Bounded pair rounds
 
-1. Principal A and Principal B freeze independent openings.
+1. Both principals freeze independent openings.
 2. The driver writes a complete synthesis against the frozen brief and both openings.
 3. The navigator critiques the exact artifact hash, tests assumptions, and names the next material movement.
 4. The pair records the revision and critique as one completed round.

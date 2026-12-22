@@ -9,10 +9,10 @@ Machine records use JSON. Human artifacts use Markdown. JSON records must valida
   "schema_version": "1.0",
   "operation_id": "indentation-war-001",
   "round": 1,
-  "role": "principal-a",
+  "role": "Charolette",
   "model": {
     "provider": "example",
-    "family": "family-a",
+    "family": "example-family",
     "build": "exact-build"
   },
   "input_hashes": ["sha256:0000000000000000000000000000000000000000000000000000000000000000"],

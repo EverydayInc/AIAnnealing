@@ -27,7 +27,7 @@ The first command only prints a plan. The second copies the skill. The installer
 
 Use your harness's equivalent of:
 
-- Principal A and Principal B as equal pair programmers
+- Two principals, called by their own names, as equal pair programmers
 - Operator/coordinator for deterministic sequencing only
 - Pareto evaluator using `agents/PARETO.md`
 - Human owner for decisions and authority the pair does not hold

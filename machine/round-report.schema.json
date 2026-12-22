@@ -9,7 +9,12 @@
     "schema_version": {"const": "1.0"},
     "operation_id": {"type": "string", "minLength": 1},
     "round": {"type": "integer", "minimum": 0},
-    "role": {"enum": ["principal-a", "principal-b", "coordinator"]},
+    "role": {
+      "description": "The participant's own name, or coordinator. Labels that sort (A/B, 1/2, first/second) are rejected.",
+      "type": "string",
+      "minLength": 1,
+      "not": {"pattern": "^(([Pp]rincipal|[Pp]eer|[Aa]gent)[-_ ]?)?([A-Za-z]|[0-9]+|[Ff]irst|[Ss]econd)$"}
+    },
     "model": {
       "type": "object",
       "additionalProperties": false,
