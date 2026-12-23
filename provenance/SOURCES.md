@@ -11,7 +11,7 @@ The portable package was built from live definitions in the Everyday Multica wor
 | AIRetool Notebook entry, “Pareto Takes the Hammer Away (The Material Stopped Moving),” 2026-10-28 | Not redistributed | — | Source framing and special-use caveat |
 | AIRetool Notebook entry, “The Art of the Subtle Movement,” 2026-11-13 | Not redistributed | — | Source field observation; no text copied into package except the method's own phrase “subtle movement” |
 
-The portable adaptation replaces local participant names with Principal A/B, removes Multica-specific status authority, and adds explicit duty-bound circuit breakers, machine schemas, install tooling, and fixtures.
+The portable adaptation leaves each pair to use its own agents' names, removes Multica-specific status authority, and adds explicit duty-bound circuit breakers, machine schemas, install tooling, and fixtures.
 
 Version 02 applies Todd Beckett's 2026-11-22 correction to the active package: Annealing is a pair-programming model with equal principals and rotating driver/navigator duties. No lead, master/slave, or Warden role exists. The v01 snapshot remains unchanged as provenance rather than current instruction.
 

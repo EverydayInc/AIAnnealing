@@ -36,7 +36,7 @@ annealing-pareto-v02/
 
 ## The pair and supporting roles
 
-- **Principal A and Principal B:** one equal-authority pair. Both can originate, implement, test, challenge, and revise. Driver and navigator rotate; neither is the lead.
+- **Two principals, called by their own names:** one equal-authority pair. Both can originate, implement, test, challenge, and revise. Driver and navigator rotate; neither is the lead.
 - **Operator/coordinator:** freezes grounding, records hashes, and sequences turns. This is process plumbing, not authority over the pair or artifact.
 - **Pareto:** evaluates movement. Pareto is not a lead, manager, Warden, solution author, approver, or completion authority.
 - **Human owner:** supplies missing preference, authority, evidence, or a new cut. The human can accept the current artifact or restart the process with changed grounding.
@@ -128,6 +128,6 @@ If the package returns transcript dumps, hides obligations, or declares the answ
 
 ## Design provenance
 
-This toolkit packages Todd Beckett's Annealing and special-use Pareto Forms as used in the Everyday Multica Pilot. `provenance/` preserves the exact v01 live definitions and their hashes. Version 02 corrects the active model: the principals are an equal pair, driver/navigator duties rotate, and no lead, master/slave, or Warden role exists. Principal A/B replace local agent names, and local Multica authority clauses are removed.
+This toolkit packages Todd Beckett's Annealing and special-use Pareto Forms as used in the Everyday Multica Pilot. `provenance/` preserves the exact v01 live definitions and their hashes. Version 02 corrects the active model: the principals are an equal pair, driver/navigator duties rotate, and no lead, master/slave, or Warden role exists. Each pair uses its own agents' names, never sorted labels, and local Multica authority clauses are removed.
 
 The packaging structure borrows public patterns—not prose—from the Agent Skills specification, Anthropic's skills repository, obra/superpowers, Vercel's agent-skills, and the ASD-STE100 skill package: progressive disclosure, clear trigger boundaries, hard gates, deterministic validators, worked fixtures, pinned provenance, and clean extraction checks.
